@@ -142,6 +142,11 @@ button {
   border: 1px solid hsl(154, 57%, 45%);
 }
 
+.form-section button:hover{
+  opacity: 0.7;
+  cursor: pointer;
+}
+
 /*---------------FOOTER---------------------*/
 
 .attribution {
@@ -172,7 +177,7 @@ button {
   }
 
   h1 {
-    font-size: 4rem;
+    font-size: 2.5rem;
     line-height: 1.2;
     font-family: "poppins bold";
   }
